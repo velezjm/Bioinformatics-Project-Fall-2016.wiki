@@ -12,8 +12,9 @@ MODULES AVAILABLE IN NEWTON:  https://newton.utk.edu/doc/Documentation/ManagingY
 `mkdir cenogeo
 mkdir 1_alignment`
 
-4. Transfer FASTA file to Newton
-	a. Transferred using WinSCP
+4. Transfer FASTA file to Newton  
+
+   a. Transferred using WinSCP
 
 5. Request necessary memory and node needed to run project 
 
