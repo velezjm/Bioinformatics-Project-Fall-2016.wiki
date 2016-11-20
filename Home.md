@@ -72,11 +72,11 @@ require(“msa”)`
 
 17. Phylogenetic Tree Generation - load and confirm that you have the file you need to work with 
 
-`read.dna("CG_Sequencing_FASTA.aln", format = "clustal", skip = 0, nlines = 0, comment.char = "#", as.character = FALSE, as.matrix = NULL) 
+`read.dna("CG_Sequencing_FASTA.aln", format = "clustal", skip = 0, nlines = 0, comment.char = "#", as.character = FALSE, as.matrix = NULL)`
 
-ceno.geo.aln.phydat=read.phyDat("\\Users\\ekf\\Desktop\\CG Sequences\\CG_Sequencing_FASTA.aln", format="clustal")
+`ceno.geo.aln.phydat=read.phyDat("\\Users\\ekf\\Desktop\\CG Sequences\\CG_Sequencing_FASTA.aln", format="clustal")`
 
-summary(ceno.geo.aln.phydat)[1:5,]`
+`summary(ceno.geo.aln.phydat)[1:5,]`
 
 > > Length         Class    Mode     
 
