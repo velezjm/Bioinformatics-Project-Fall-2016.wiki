@@ -57,7 +57,7 @@ require(“msa”)
 
 13. Load .aln file into R
 
-cgalign <- read.alignment("\\Users\\ekf\\Desktop\\CG Sequences\\CG_Sequencing_FASTA.aln", format="clustal")
+'cgalign <- read.alignment("\\Users\\ekf\\Desktop\\CG Sequences\\CG_Sequencing_FASTA.aln", format="clustal")'
 
 14. Install CRAN ape package in RStudio by going to Tools - Install Packages – ape
 
@@ -74,12 +74,12 @@ require(phangorn)
 read.dna("CG_Sequencing_FASTA.aln", format = "clustal", skip = 0, nlines = 0, comment.char = "#", as.character = FALSE, as.matrix = NULL) 
 ceno.geo.aln.phydat=read.phyDat("\\Users\\ekf\\Desktop\\CG Sequences\\CG_Sequencing_FASTA.aln", format="clustal")
 summary(ceno.geo.aln.phydat)[1:5,]
-Length         Class    Mode     
-CG_12.4 "135"  "-none-" "numeric"
-CG_12.5 "135"  "-none-" "numeric"
-CG_12.6 "135"  "-none-" "numeric"
-CG_13.1 "135"  "-none-" "numeric"
-CG_6.2  "135"  "-none-" "numeric"
+> > Length         Class    Mode     
+> > CG_12.4 "135"  "-none-" "numeric"
+> > CG_12.5 "135"  "-none-" "numeric"
+> > CG_12.6 "135"  "-none-" "numeric"
+> > CG_13.1 "135"  "-none-" "numeric"
+> > CG_6.2  "135"  "-none-" "numeric"
 
 18.  Neighbor Joining phylogeny using NJ() from ape:
 
