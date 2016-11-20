@@ -91,7 +91,9 @@ summary(ceno.geo.aln.phydat)[1:5,]`
 18.  Neighbor Joining phylogeny using NJ() from ape:
 
 `ceno.geo.phydat.dist=dist.ml(ceno.geo.aln.phydat)
+
 ceno.geo.NJ=NJ(ceno.geo.phydat.dist)
+
 plot.phylo(ceno.geo.NJ, use.edge.length=FALSE, cex=0.8)`
 
 19. Parsimony algorithm (best phylogeny = minimum base pair changes): 
@@ -101,5 +103,7 @@ plot.phylo(ceno.geo.NJ, use.edge.length=FALSE, cex=0.8)`
 20. GENEious Phylogenetic Tree using ClustalW File:
 	a. Settings in Geneious Tree Builder: 
 	Genetic Distance Model:  Tamura-Nei
-	Tree Build Method:  Neighbor-Joining
-	Outgroup:  No Outgroup
+	
+        Tree Build Method:  Neighbor-Joining
+	
+        Outgroup:  No Outgroup
