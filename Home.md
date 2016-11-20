@@ -73,7 +73,9 @@ require(“msa”)`
 17. Phylogenetic Tree Generation - load and confirm that you have the file you need to work with 
 
 `read.dna("CG_Sequencing_FASTA.aln", format = "clustal", skip = 0, nlines = 0, comment.char = "#", as.character = FALSE, as.matrix = NULL) 
+
 ceno.geo.aln.phydat=read.phyDat("\\Users\\ekf\\Desktop\\CG Sequences\\CG_Sequencing_FASTA.aln", format="clustal")
+
 summary(ceno.geo.aln.phydat)[1:5,]`
 
 > > Length         Class    Mode     
@@ -102,6 +104,9 @@ plot.phylo(ceno.geo.NJ, use.edge.length=FALSE, cex=0.8)`
 
 20. GENEious Phylogenetic Tree using ClustalW File:
 	a. Settings in Geneious Tree Builder: 
+
 > Genetic Distance Model:  Tamura-Nei
+>
 > Tree Build Method:  Neighbor-Joining
+>
 > Outgroup:  No Outgroup
