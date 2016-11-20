@@ -102,8 +102,6 @@ plot.phylo(ceno.geo.NJ, use.edge.length=FALSE, cex=0.8)`
 
 20. GENEious Phylogenetic Tree using ClustalW File:
 	a. Settings in Geneious Tree Builder: 
-	Genetic Distance Model:  Tamura-Nei
-	
-        Tree Build Method:  Neighbor-Joining
-	
-        Outgroup:  No Outgroup
+> Genetic Distance Model:  Tamura-Nei
+> Tree Build Method:  Neighbor-Joining
+> Outgroup:  No Outgroup
