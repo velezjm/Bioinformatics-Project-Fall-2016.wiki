@@ -57,7 +57,7 @@ require(“msa”)
 
 13. Load .aln file into R
 
-'cgalign <- read.alignment("\\Users\\ekf\\Desktop\\CG Sequences\\CG_Sequencing_FASTA.aln", format="clustal")'
+`cgalign <- read.alignment("\\Users\\ekf\\Desktop\\CG Sequences\\CG_Sequencing_FASTA.aln", format="clustal")`
 
 14. Install CRAN ape package in RStudio by going to Tools - Install Packages – ape
 
